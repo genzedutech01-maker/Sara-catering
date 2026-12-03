@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10271d">
+<meta name="description" content="Sara Catering — thoughtfully prepared vegetarian and non-vegetarian catering for your celebrations.">
+<title>Sara Catering — A Feast on a Leaf</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--forest:#10271d;--forest2:#193b2b;--leaf:#38764b;--gold:#d6b878;--cream:#f5f0e5;--ink:#1c281f;--muted:#718075;--line:rgba(25,59,43,.13)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}button{font:inherit;cursor:pointer}.hidden{display:none!important}
+.hero{min-height:100svh;background:radial-gradient(ellipse at 50% 25%,#244b36 0%,#142f22 48%,#0b1c14 100%);color:#fff;display:grid;place-items:center;padding:32px;position:relative;overflow:hidden;text-align:center}
+.hero:before,.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid rgba(214,184,120,.12);border-radius:50%;pointer-events:none}.hero:after{width:570px;height:570px}
+.hero-inner{position:relative;z-index:2;max-width:700px}.brand-mark{width:74px;height:74px;border:1px solid rgba(214,184,120,.7);border-radius:50%;display:grid;place-items:center;margin:0 auto 24px;color:var(--gold);font-family:Georgia,serif;font-size:34px;box-shadow:0 0 50px #d6b87818}
+.eyebrow{font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:700}.hero h1{font:600 clamp(46px,8vw,86px)/1 'Playfair Display',serif;letter-spacing:.025em;margin:17px 0 14px}.hero-copy{color:#d1dbd2;line-height:1.8;font-size:14px;max-width:470px;margin:0 auto}.rule{height:1px;width:72px;background:var(--gold);margin:27px auto}
+.choice-label{font:500 19px 'Playfair Display',serif;margin:0 0 17px}.choices{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.choice{min-width:155px;border:1px solid #d6b87888;border-radius:5px;padding:15px 24px;background:#ffffff09;color:#fff;transition:.25s}.choice:hover{background:var(--gold);color:#14251b;transform:translateY(-3px)}.choice strong{display:block;letter-spacing:.17em;font-size:12px}.choice small{display:block;font-size:10px;opacity:.7;margin-top:5px}.hero-foot{margin-top:38px;color:#9caa9e;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+.float-leaf{position:absolute;top:-50px;width:17px;height:30px;background:linear-gradient(130deg,#a8c87b,#39794b 65%,#21482d);border-radius:100% 0 100% 0;opacity:.65;animation:fall 12s linear infinite}.float-leaf:nth-child(2){left:18%;animation-delay:-4s;transform:scale(.7)}.float-leaf:nth-child(3){left:76%;animation-delay:-8s;transform:scale(1.2)}.float-leaf:nth-child(4){left:90%;animation-delay:-2s;transform:scale(.6)}@keyframes fall{to{top:110%;transform:translateX(90px) rotate(280deg)}}
+.topbar{position:sticky;top:0;z-index:20;background:#10271ded;backdrop-filter:blur(14px);color:white;display:flex;align-items:center;justify-content:space-between;padding:15px 5vw;border-bottom:1px solid #ffffff19}.mini-brand{font:600 22px 'Playfair Display',serif;letter-spacing:.04em}.mini-brand span{color:var(--gold)}.top-actions{display:flex;gap:10px;align-items:center}.pill{border:1px solid #ffffff50;border-radius:30px;padding:8px 14px;background:transparent;color:#fff;font-size:11px}.pill.gold{background:var(--gold);border-color:var(--gold);color:#14251b}
+.menu-intro{background:var(--forest);color:#fff;padding:56px 6vw 48px}.menu-intro .eyebrow{color:var(--gold)}.menu-intro h2{font:600 clamp(36px,5vw,58px)/1.1 'Playfair Display',serif;margin:13px 0}.menu-intro p{color:#c3d0c5;max-width:560px;line-height:1.8;font-size:13px}
+.experience{display:grid;grid-template-columns:minmax(340px, .95fr) minmax(360px,1.05fr);gap:5vw;max-width:1440px;margin:auto;padding:46px 5vw 100px;align-items:start}
+.leaf-column{position:sticky;top:92px;align-self:start}.leaf-heading{display:flex;justify-content:space-between;align-items:center;margin:0 0 16px}.leaf-heading span:first-child{font:600 23px 'Playfair Display',serif}.leaf-heading small{font-size:10px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+.leaf-stage{position:relative;min-height:570px;border-radius:20px;background:linear-gradient(145deg,#e9e0cb,#d5c9ad);padding:24px;overflow:hidden;box-shadow:0 22px 55px #243b2b20}
+.table-grain{position:absolute;inset:0;background:repeating-linear-gradient(2deg,transparent 0 34px,#987c4b0b 35px 37px),radial-gradient(ellipse at 50% 50%,#fff4 0%,transparent 70%)}
+.banana-leaf{position:absolute;inset:7% 5%;border-radius:48% 5% 48% 5% / 9% 45% 8% 45%;background:radial-gradient(ellipse at 30% 25%,#8bb85b,#4e913e 42%,#286a36 78%,#17482c);transform:rotate(-3deg);box-shadow:inset 0 0 35px #123d2c88,0 16px 26px #142d1d45;overflow:hidden}
+.banana-leaf:before{content:"";position:absolute;left:50%;top:-5%;height:112%;width:4px;background:linear-gradient(90deg,#17472b,#b0c875,#285a32);transform:rotate(3deg);box-shadow:0 0 10px #d1e39b55}
+.banana-leaf:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(12deg,transparent 0 23px,#d7ed9a18 24px 25px,transparent 26px 40px);opacity:.7}
+.leaf-veins{position:absolute;z-index:1;inset:0;background:linear-gradient(170deg,transparent 49.5%,#d6ed9b66 50%,transparent 50.5%);opacity:.55}
+.food-on-leaf{position:absolute;inset:0;z-index:3}.food-piece{position:absolute;width:78px;height:54px;border-radius:50%;display:grid;place-items:center;font-size:27px;background:radial-gradient(ellipse at 40% 35%,#fff8,#fff0 60%),linear-gradient(145deg,#f8e8bf,#b77b36);border:3px solid #e8d6a8;box-shadow:0 5px 9px #173d2480, inset 0 0 0 2px #ffffff66;opacity:0;transform:translateY(-28px) scale(.6);transition:opacity .65s,transform .75s cubic-bezier(.2,.8,.2,1)}
+.food-piece.show{opacity:1;transform:translateY(0) scale(1)}.food-piece.rice{width:118px;height:88px;background:radial-gradient(ellipse,#fff9e9,#e8d9b5);border-radius:48% 52% 45% 55%;font-size:33px}
+.leaf-caption{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#f9f4e6;font-size:9px;letter-spacing:.2em;text-transform:uppercase;z-index:5;text-shadow:0 1px 4px #14351f}
+.leaf-count{font-size:11px;color:var(--muted);margin-top:14px;text-align:center}
+.menu-column{padding-top:3px}.menu-progress{height:3px;background:#dcd5c5;border-radius:4px;overflow:hidden;margin-bottom:30px}.menu-progress span{display:block;height:100%;width:0;background:var(--leaf);transition:width .3s}
+.menu-section{min-height:480px;padding:20px 0 60px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;scroll-margin-top:100px}
+.menu-section .number{font-size:10px;letter-spacing:.22em;color:#8c9a8e;text-transform:uppercase}.menu-section h3{font:600 clamp(29px,3.5vw,42px)/1.1 'Playfair Display',serif;margin:12px 0}.menu-section p{font-size:13px;line-height:1.8;color:#66736a;max-width:480px}
+.dish-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}.dish{background:#fffdf8;border:1px solid #e8e1d3;border-radius:10px;padding:13px 14px;display:flex;align-items:center;gap:10px;box-shadow:0 4px 14px #1a30200a}.dish .emoji{font-size:22px}.dish b{font-size:12px;font-weight:600;display:block}.dish small{font-size:10px;color:#829086}
+.section-tag{display:inline-flex;align-items:center;gap:7px;color:#517c53;font-size:10px;letter-spacing:.13em;text-transform:uppercase}.section-tag:before{content:"";width:18px;height:1px;background:#8ca77c}
+.cta{background:var(--forest);color:white;padding:70px 7vw;text-align:center}.cta h2{font:600 clamp(34px,5vw,54px) 'Playfair Display',serif;margin:12px}.cta p{color:#c2d0c4;font-size:13px}.cta a{display:inline-block;margin-top:18px;background:var(--gold);color:#18271d;text-decoration:none;border-radius:4px;padding:14px 24px;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+footer{background:#0b1c14;color:#aab9ad;padding:22px 6vw;display:flex;justify-content:space-between;font-size:10px;letter-spacing:.08em}
+@media(max-width:850px){.experience{grid-template-columns:1fr;padding:28px 5vw 70px;gap:35px}.leaf-column{position:relative;top:auto}.leaf-stage{min-height:420px}.menu-section{min-height:380px}.menu-intro{padding:40px 6vw}.topbar{padding:13px 5vw}}
+@media(max-width:520px){.hero{padding:24px}.choice{min-width:135px}.leaf-stage{min-height:350px;padding:14px}.banana-leaf{inset:9% 4%}.food-piece{width:58px;height:43px;font-size:21px}.food-piece.rice{width:88px;height:68px}.dish-list{grid-template-columns:1fr}.menu-section{min-height:420px}.top-actions .pill{padding:7px 9px;font-size:10px}footer{gap:12px;flex-direction:column;text-align:center}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<section class="hero" id="home">
+  <i class="float-leaf" style="left:8%"></i><i class="float-leaf"></i><i class="float-leaf"></i><i class="float-leaf"></i>
+  <div class="hero-inner">
+    <div class="brand-mark">S</div>
+    <div class="eyebrow">A celebration of South Indian hospitality</div>
+    <h1>Sara Catering</h1>
+    <p class="hero-copy">Thoughtfully prepared food. Beautifully served. Memorable celebrations, made with care.</p>
+    <div class="rule"></div>
+    <p class="choice-label">Choose your feast</p>
+    <div class="choices">
+      <button class="choice" data-kind="veg"><strong>VEGETARIAN</strong><small>Fresh · Traditional · Flavourful</small></button>
+      <button class="choice" data-kind="nonveg"><strong>NON-VEGETARIAN</strong><small>Rich · Authentic · Signature</small></button>
+    </div>
+    <div class="hero-foot">Weddings · Celebrations · Gatherings</div>
+  </div>
+</section>
+<div id="menuApp" class="hidden">
+  <header class="topbar"><div class="mini-brand">SARA <span>CATERING</span></div><div class="top-actions"><button class="pill" id="switchMenu">Switch menu</button><button class="pill gold" id="backHome">Home</button></div></header>
+  <section class="menu-intro"><div class="eyebrow">The Sara Catering menu</div><h2 id="menuTitle">Vegetarian Feast</h2><p id="menuDescription">A thoughtfully composed traditional feast, served one beautiful course at a time.</p></section>
+  <main class="experience">
+    <aside class="leaf-column"><div class="leaf-heading"><span>Your banana leaf</span><small id="leafStatus">Ready to serve</small></div><div class="leaf-stage"><div class="table-grain"></div><div class="banana-leaf"><div class="leaf-veins"></div><div class="food-on-leaf" id="foodOnLeaf"></div></div><div class="leaf-caption">A feast, served with love</div></div><div class="leaf-count" id="leafCount">0 dishes served · Scroll to begin</div></aside>
+    <div class="menu-column"><div class="menu-progress"><span id="progressBar"></span></div><div id="menuSections"></div></div>
+  </main>
+  <section class="cta"><div class="eyebrow">Make your occasion memorable</div><h2>Let’s plan your feast.</h2><p>Tell us about your celebration and we’ll help create a menu around it.</p><a href="mailto:hello@saracatering.in?subject=Catering%20Enquiry">Enquire about catering</a></section>
+  <footer><span>© <span id="year"></span> Sara Catering</span><span>Made for moments worth sharing</span></footer>
+</div>
+<script>
+const menus={
+ veg:{title:'Vegetarian Feast',desc:'A generous South Indian vegetarian spread, with every dish finding its place on the banana leaf.',sections:[
+ {name:'The welcome',desc:'A lovely beginning with traditional favourites and little bites to awaken the appetite.',items:[['🥒','Kosumalli','Fresh lentil & cucumber salad'],['🥥','Coconut Thogayal','Fresh-ground coconut chutney'],['🥭','Mango Pickle','Traditional tangy pickle'],['🧂','Rock Salt','A classic first serving']]},
+ {name:'Crisp & golden',desc:'Freshly prepared savouries, served warm and crisp.',items:[['🟡','Medhu Vadai','Golden lentil fritter'],['🫓','Appalam','Crisp papadum'],['🥔','Potato Roast','Spiced, pan-roasted potatoes'],['🍌','Raw Banana Fry','South Indian vazhakkai fry']]},
+ {name:'Garden on a leaf',desc:'Seasonal vegetables, coconut and gentle spices come together in homestyle preparations.',items:[['🥕','Carrot Poriyal','Carrot with coconut tempering'],['🥬','Beans Poriyal','Fresh beans stir-fry'],['🥥','Avial','Mixed vegetables in coconut'],['🍲','Vegetable Kootu','Lentils & seasonal vegetables']]},
+ {name:'The heart of the meal',desc:'Comforting gravies and soulful classics, made for hot rice.',items:[['🍚','Steamed Rice','Soft, fluffy rice'],['🟠','Sambar','Lentil stew with vegetables'],['🍵','Pepper Rasam','Peppery tamarind broth'],['🥣','Mor Kuzhambu','Cooling yoghurt curry']]},
+ {name:'A sweet finish',desc:'A little sweetness to complete the traditional feast.',items:[['🍮','Paal Payasam','Slow-cooked milk pudding'],['🟨','Mysore Pak','Traditional ghee sweet'],['🍌','Fresh Banana','A naturally sweet finish'],['🥛','Curd','Cool and refreshing']] }
+ ]},
+ nonveg:{title:'Non-Vegetarian Feast',desc:'A bold, celebratory menu of South Indian favourites, served course by course on a fresh banana leaf.',sections:[
+ {name:'The welcome',desc:'Start with bright flavours and traditional accompaniments.',items:[['🥒','Onion Salad','Fresh onion & lemon'],['🥭','Mango Pickle','Traditional spicy pickle'],['🥣','Mint Chutney','Fresh mint & herbs'],['🫓','Appalam','Crisp papadum']]},
+ {name:'Crisp & sizzling',desc:'Signature starters with a satisfying crunch and aromatic spice.',items:[['🍗','Chicken 65','Spicy fried chicken'],['🍤','Prawn Fry','Coastal-style masala prawns'],['🐟','Fish Fry','Golden fish with house spices'],['🥚','Pepper Egg','Pepper masala egg']]},
+ {name:'From the kitchen',desc:'Slow-cooked gravies layered with freshly ground spices.',items:[['🍗','Chicken Curry','Traditional chicken kuzhambu'],['🍖','Mutton Chukka','Peppery dry mutton'],['🐟','Fish Curry','Tangy coastal fish curry'],['🥚','Egg Masala','Eggs in rich onion gravy']]},
+ {name:'The signature serving',desc:'A generous centrepiece, fragrant with whole spices and herbs.',items:[['🍚','Seeraga Samba Biryani','Aromatic short-grain biryani'],['🍗','Chicken Biryani','Classic dum-style chicken biryani'],['🍖','Mutton Biryani','Slow-cooked mutton biryani'],['🥣','Raita','Cooling onion yoghurt']]},
+ {name:'A sweet finish',desc:'End the feast with something indulgent and refreshing.',items:[['🍮','Paal Payasam','Slow-cooked milk pudding'],['🟨','Kesari','Saffron semolina sweet'],['🍌','Fresh Banana','A naturally sweet finish'],['🥛','Sweet Curd','Cool and refreshing']] }
+ ]}
+};
+const positions=[[15,15],[66,14],[34,31],[74,42],[17,55],[47,66],[72,76],[36,83],[54,20],[12,40],[83,60],[49,48]];
+let current='veg',served=new Set(),observer;
+function renderMenu(kind){
+ current=kind;served.clear();document.getElementById('menuTitle').textContent=menus[kind].title;document.getElementById('menuDescription').textContent=menus[kind].desc;
+ document.getElementById('foodOnLeaf').innerHTML='';document.getElementById('leafCount').textContent='0 dishes served · Scroll to begin';document.getElementById('leafStatus').textContent='Ready to serve';document.getElementById('progressBar').style.width='0%';
+ const root=document.getElementById('menuSections');root.innerHTML='';
+ menus[kind].sections.forEach((s,i)=>{const el=document.createElement('section');el.className='menu-section';el.dataset.index=i;el.innerHTML='<span class="number">COURSE 0'+(i+1)+' / 0'+menus[kind].sections.length+'</span><span class="section-tag">Served fresh</span><h3>'+s.name+'</h3><p>'+s.desc+'</p><div class="dish-list">'+s.items.map((it,j)=>'<div class="dish"><span class="emoji">'+it[0]+'</span><span><b>'+it[1]+'</b><small>'+it[2]+'</small></span></div>').join('')+'</div>';root.appendChild(el)});
+ if(observer)observer.disconnect();
+ observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){serveSection(Number(entry.target.dataset.index));}}),{threshold:.42});
+ document.querySelectorAll('.menu-section').forEach(el=>observer.observe(el));
+}
+function serveSection(i){
+ const s=menus[current].sections[i],leaf=document.getElementById('foodOnLeaf');
+ s.items.forEach((item,j)=>{const id=i+'-'+j;if(served.has(id))return;served.add(id);const d=document.createElement('div');d.className='food-piece'+(item[1].toLowerCase().includes('rice')||item[1].toLowerCase().includes('biryani')?' rice':'');const p=positions[(i*4+j)%positions.length];d.style.left=p[0]+'%';d.style.top=p[1]+'%';d.title=item[1];d.setAttribute('aria-label',item[1]);d.textContent=item[0];leaf.appendChild(d);requestAnimationFrame(()=>requestAnimationFrame(()=>d.classList.add('show')))});
+ document.getElementById('leafCount').textContent=served.size+' dishes served';document.getElementById('leafStatus').textContent='Course '+(i+1)+' served';document.getElementById('progressBar').style.width=((i+1)/menus[current].sections.length*100)+'%';
+}
+function openMenu(kind){document.getElementById('home').classList.add('hidden');document.getElementById('menuApp').classList.remove('hidden');renderMenu(kind);window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('[data-kind]').forEach(b=>b.addEventListener('click',()=>openMenu(b.dataset.kind)));
+document.getElementById('backHome').addEventListener('click',()=>{document.getElementById('menuApp').classList.add('hidden');document.getElementById('home').classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'})});
+document.getElementById('switchMenu').addEventListener('click',()=>openMenu(current==='veg'?'nonveg':'veg'));
+document.getElementById('year').textContent=new Date().getFullYear();
+window.addEventListener('scroll',()=>{if(!document.getElementById('menuApp').classList.contains('hidden')){const max=document.documentElement.scrollHeight-innerHeight;const pct=max>0?scrollY/max*100:0;document.getElementById('progressBar').style.width=Math.max(parseFloat(document.getElementById('progressBar').style.width)||0,pct*.9)+'%'}});
+</script>
+</body></html>
